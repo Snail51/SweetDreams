@@ -1,0 +1,5 @@
+// MINIFIED VERSION OF THE FILE OF THE SAME NAME IN THE `src` FOLDER
+// MINIFIED WITH https://www.toptal.com/developers/javascript-minifier
+// MINIFIED AT Tue Dec 29 04:05:25 PM EST 2026
+
+window.isBlanking=!1,document.addEventListener("fullscreenchange",()=>{null!==document.fullscreenElement&&window.isBlanking?document.getElementById("blanking").style.visibility="visible":document.getElementById("blanking").style.visibility="hidden"}),window.blankScreen=function(){window.isBlanking=!0,document.body.requestFullscreen().catch(e=>{console.error(`Error enabling fullscreen: ${e.message}`)}),exitBlanking=function(){e.abort(),null!==document.fullscreenElement&&(document.exitFullscreen(),window.isBlanking=!1)};var e=new AbortController;setTimeout(()=>document.addEventListener("keydown",exitBlanking,{signal:e.signal}),0),setTimeout(()=>document.addEventListener("click",exitBlanking,{signal:e.signal}),0)};

@@ -134,6 +134,9 @@
         <!-- Set up screen wakeLock toggle -->
         <script src="./code/exe/PreventSleep.js" defer></script>
 
+        <!-- Set up screen blanking button -->
+        <script src="./code/exe/ScreenBlanking.js" defer></script>
+
     </head>
 
     <body style="background-color: rgb(44, 46, 54); color: whitesmoke; font-size: 4vmin;">
@@ -161,7 +164,8 @@
                     <a target="_blank" href="https://github.com/Snail51/SweetDreams" style="margin: 1%"><i class="fa-brands fa-github"></i></a>
                     <a target="_blank" href="https://forms.gle/GBtEigR1eXf3AaPv8" style="margin: 1%"><i class="fa-solid fa-comment-exclamation"></i></a>
                     <a target="_blank" href="https://github.com/Snail51/SweetDreams/releases" style="margin: 1%"><i class="fa-solid fa-download"></i></a>
-                    <a href="#" style="margin: 1%" id="wakeLock" onclick="window.requestWakeLock()" title="Stop device from sleeping"><i class="fa-solid fa-lock-keyhole-open" id="wakeLockIcon"></i></a>
+                    <a href="#" style="margin: 1%" id="wakeLock" onclick="{ event.preventDefault() ; window.requestWakeLock() }" title="Stop device from sleeping"><i class="fa-solid fa-lock-keyhole-open" id="wakeLockIcon"></i></a>
+                    <a href="#" style="margin: 1%" id="screenBlanking" onclick="{ event.preventDefault() ; window.blankScreen() }" title="Blank out the screen with solid black"><i class="fa-solid fa-eye-slash"></i></a>
                 </div>
                 <!-- Global "Disable all Sounds" and Volume Slider -->
                 <div class="audioContainer" style="width: 20vw">
@@ -176,6 +180,8 @@
                     <input id="globalVolume" type="range" class="SLIDER" oninput="window.adjustGlobalVolume()" onchange="window.storeGlobalVolume()">
                 </div>
             </div>
+
+            <img id="blanking" src="./img/blanking.png" style="position: fixed; top: -100vh; left: -100vw; width: 200vw; height:200vh; visibility: hidden; z-index: 999; cursor: none;">
             
             <br>
 
