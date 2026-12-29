@@ -131,6 +131,8 @@
         <!-- Debug background color assistant for elemnt boundary checking -->
          <script src="./code/exe/debugRandomColors.js"></script>
 
+        <!-- Set up screen wakeLock toggle -->
+        <script src="./code/exe/PreventSleep.js" defer></script>
 
     </head>
 
@@ -159,6 +161,7 @@
                     <a target="_blank" href="https://github.com/Snail51/SweetDreams" style="margin: 1%"><i class="fa-brands fa-github"></i></a>
                     <a target="_blank" href="https://forms.gle/GBtEigR1eXf3AaPv8" style="margin: 1%"><i class="fa-solid fa-comment-exclamation"></i></a>
                     <a target="_blank" href="https://github.com/Snail51/SweetDreams/releases" style="margin: 1%"><i class="fa-solid fa-download"></i></a>
+                    <a href="#" style="margin: 1%" id="wakeLock" onclick="window.requestWakeLock()" title="Stop device from sleeping"><i class="fa-solid fa-lock-keyhole-open" id="wakeLockIcon"></i></a>
                 </div>
                 <!-- Global "Disable all Sounds" and Volume Slider -->
                 <div class="audioContainer" style="width: 20vw">
